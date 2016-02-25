@@ -4,6 +4,7 @@
 Puzzle Bobble: Bust-A-Move is a spin-off puzzle game of the Bubble Bobble saga, in which with the help of the dinosaurs Bub and Bob we must shoot bubbles into pairs of three in order to advancing into the levels. It was the first game of the Bust-A-Move series than soon took off turning into multiple clones and sequels.
 
 #### Analysis of each level
+As you reach further into the game, advancing through the levels, 
 Eventhough each level changes the patterns and colours of the bubbles and the background, the layout remains identical for evey single one of them with 5 major areas where the game is displayed:
 
 ![](https://raw.githubusercontent.com/Andreu997/Puzzle-Bobble/master/Screenshots/Level%20design.jpg)
