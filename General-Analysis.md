@@ -3,14 +3,14 @@
 #### Genre
 ()
 
-### Similar Games
+#### Similar Games
 ()
 
-### Market positioning
+#### Market positioning
 ()
 
-### Technical profile
+#### Technical profile
 ()
 
-### History of the Game
+#### History of the Game
 ()
