@@ -6,7 +6,7 @@ Puzzle Bobble: Bust-A-Move is a spin-off puzzle game of the Bubble Bobble saga, 
 #### Analysis of each level
 Eventhough each level changes the patterns and colours of the bubbles and the background, the layout remains identical for evey single one of them with 5 major areas where the game is displayed:
 
-![](C:\Users\Marc\Documents\Project 1)
+
 
 **[1] - Game information:** Located at the bottom part of the screen, displays the level you are currently playing in and the amount of credits left before you run out of chances to continue playing if losing.
 
