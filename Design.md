@@ -5,7 +5,7 @@ Puzzle Bobble: Bust-A-Move is a spin-off puzzle game of the Bubble Bobble saga, 
 
 #### Analysis of each level
 Eventhough each level changes the patterns and colours of the bubbles and the background, the layout remains identical for evey single one of them with 5 major areas where the game is displayed:
-*1. Game information: Located at the bottom part of the screen, displays the level you are currently playing in and the amount of credits left before you run out of chances to continue playing if losing.
+1. Game information: Located at the bottom part of the screen, displays the level you are currently playing in and the amount of credits left before you run out of chances to continue playing if losing.
 *2. Shooting area: Inside this block the main event of the game (shooting bubbles) is displayed in the center with an arrow pointing in the direction the bubble will be sent. Next to it a sack containing the next bubble that will be shot next turn. A line, more or less tangent to the circle where the arrow is, marks the limit that the bubbles can reach. At the same time Bub and Bob are there dancing to the chiptune music and will warn you of different events, such as running out of time to shoot the bubble.
 *3. Puzzle area: This area is where the bubbles are put in a pattern for you to decide where you want to shoot.
 *4. Level information: In this part the amount of points given by each explosion of bubbles is shown, which will add up to the total score also displayed. At the very top you have the player that is currently playing the level (Player 1 or Player 2).
