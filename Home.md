@@ -4,14 +4,16 @@
 
 (members + github accounts)
 
-### 1-General analysis
+### [1-General analysis](https://github.com/Andreu997/Puzzle-Bobble/wiki/General-Analysis)
 · Genre
 
-· Similar games
+· Similar Games
 
 · Market positioning
 
 · Technical profile
+
+· History of the Game
 
 
 ### 2-Design
