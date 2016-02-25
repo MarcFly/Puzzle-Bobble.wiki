@@ -1,6 +1,7 @@
 ##Welcome to the Puzzle-Bobble wiki!
 
-(title image + description)  
+(title image + description)
+[title screenshot](https://github.com/Andreu997/Puzzle-Bobble/blob/master/Screenshots/Intro_Screenshot.jpg)
 
 (members + github accounts)
 
