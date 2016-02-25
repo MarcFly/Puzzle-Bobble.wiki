@@ -7,9 +7,9 @@
 ### [1- General analysis](https://github.com/Andreu997/Puzzle-Bobble/wiki/General-Analysis)
 #### Genre
 
-#### Similar Games
+* #### Similar Games
 
-#### Market positioning
+* #### Market positioning
 
 #### Technical profile
 
