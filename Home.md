@@ -22,16 +22,13 @@
 
 · Gameplay
 
-
 ### [3- User Interface](https://github.com/Andreu997/Puzzle-Bobble/wiki/User-Interface)
 · Analysis of each UI page
-
 
 ### [4- Audio](https://github.com/Andreu997/Puzzle-Bobble/wiki/Audio)
 · Music
 
 · Fx
-
 
 ###[5- Art](https://github.com/Andreu997/Puzzle-Bobble/wiki/Art)
 · Mood analysis
