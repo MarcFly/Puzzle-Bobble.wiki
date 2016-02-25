@@ -2,7 +2,7 @@
 
 (title image + description)
 
-[title screenshot](https://github.com/Andreu997/Puzzle-Bobble/blob/master/Screenshots/Intro_Screenshot.jpg)
+(https://github.com/Andreu997/Puzzle-Bobble/blob/master/Screenshots/Intro_Screenshot.jpg)
 
 (members + github accounts)
 
