@@ -1,7 +1,6 @@
 ##Welcome to the Puzzle-Bobble wiki!
 
 (title image + description)  
-![PUZZLE BOBBLE](http://www.hardcoregamer.com/wp-content/uploads/2013/01/bustamoveIC-e1358584183854.jpg)  
 
 (members + github accounts)
 
