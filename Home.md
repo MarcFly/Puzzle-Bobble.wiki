@@ -4,7 +4,7 @@
 
 ![title screenshot](https://github.com/Andreu997/Puzzle-Bobble/blob/master/Screenshots/Intro_Screenshot.jpg)
 
-(members + github accounts)
+This game is being developed by the Brony Team members, 
 
 ### [1- General analysis](https://github.com/Andreu997/Puzzle-Bobble/wiki/General-Analysis)
 * **Genre**
