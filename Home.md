@@ -16,7 +16,7 @@
 · History of the Game
 
 
-### 2-Design
+### [2-Design](https://github.com/Andreu997/Puzzle-Bobble/wiki/Design)
 · Narraitve Structures
 
 · Analysis of each level
