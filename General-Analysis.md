@@ -9,5 +9,8 @@
 ### Market positioning
 ()
 
+### Technical profile
+()
+
 ### History of the Game
 ()
