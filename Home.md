@@ -5,36 +5,36 @@
 (members + github accounts)
 
 ### [1- General analysis](https://github.com/Andreu997/Puzzle-Bobble/wiki/General-Analysis)
-* ##### Genre
+* **Genre**
 
-* ##### Similar Games
+* **Similar Games**
 
-* ##### Market positioning
+* **Market positioning**
 
-* ##### Technical profile
+* **Technical profile**
 
-* ##### History of the Game  
+* **History of the Game**
 
 ### [2- Design](https://github.com/Andreu997/Puzzle-Bobble/wiki/Design)
-* ##### Narraitve Structures
+* **Narraitve Structures**
 
-* ##### Analysis of each level
+* **Analysis of each level**
 
-* ##### Gameplay
+* **Gameplay**
 
 ### [3- User Interface](https://github.com/Andreu997/Puzzle-Bobble/wiki/User-Interface)
 * **Analysis of each UI page**
 
 ### [4- Audio](https://github.com/Andreu997/Puzzle-Bobble/wiki/Audio)
-* ##### Music
+* **Music**
 
-* ##### Fx
+* **Fx**
 
 ###[5- Art](https://github.com/Andreu997/Puzzle-Bobble/wiki/Art)
-* ##### Mood analysis
+* **Mood analysis**
 
-* ##### Sprites
+* **Sprites**
 
-* ##### Level art
+* **Level art**
 
 
