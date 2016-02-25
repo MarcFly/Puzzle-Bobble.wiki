@@ -7,13 +7,13 @@
 ### [1- General analysis](https://github.com/Andreu997/Puzzle-Bobble/wiki/General-Analysis)
 · #### Genre
 
-· #### Similar Games
+#### Similar Games
 
-· #### Market positioning
+#### Market positioning
 
-· #### Technical profile
+#### Technical profile
 
-· #### History of the Game  
+#### History of the Game  
 
 ### [2- Design](https://github.com/Andreu997/Puzzle-Bobble/wiki/Design)
 · Narraitve Structures
