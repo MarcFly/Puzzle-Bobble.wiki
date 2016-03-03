@@ -2,8 +2,9 @@
 
 This game is being developed by the Brony Team, consisting of Carlos Martínez as the QA, Pau Olivé as the main coder, Andreu Sacasas as managment and Marc Torres as the art designer.
 
-
 ![title screenshot](https://github.com/Andreu997/Puzzle-Bobble/blob/master/Screenshots/Intro_Screenshot.jpg)
+
+(general description of the game)
 
 ### [1- General analysis](https://github.com/Andreu997/Puzzle-Bobble/wiki/General-Analysis)
 * **Genre**
