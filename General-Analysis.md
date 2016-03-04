@@ -6,7 +6,7 @@ Many versions and sequels of this succesful game have been released since its fi
 
 #### Genre  
 Puzzle Bobble is a puzzle game, more specifically belonging to the tile-matching subgenre.  
-As in most of the games of this genre, Puzzle Bobble requieres strategy and thinking to perform but also needs some action-related skills such as aiming.   
+As in most of the games of this genre, Puzzle Bobble requieres strategy and thinking to perform but also needs some action-related skills such as aiming.     
 In this title, the player must match 3 or more same-color bubbles by shooting them from a "bubble cannon" to pop them and score. But there's a limited number of shots to make since every few moves the celing where the bubbles hang falls a bit.  
 In order to win the player must pop all the bubbles from the level and will lose if any bubbles reaches the deadline at the bottom of the stage. 
 
