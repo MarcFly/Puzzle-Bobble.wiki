@@ -14,10 +14,10 @@ In order to win the player must pop all the bubbles from the level and will lose
 #### Similar Games
 Due to its success, many developers were inspired by it to create their own games. An infinite variety of similar games based on the same mechanics and gameplay can be found. One good example of a successfull Puzzle Bobble inspired game is Snood (1996) which has been used by many organisations to improve and teach afflicted children and awarded with the Shareware industry Award for best action / arcade game (2004).  
 
-#### Market positioning
+#### Market Positioning
 
 
-#### Technical profile
+#### Technical Profile
 ()
 
 #### History of the Game
