@@ -15,8 +15,8 @@ In order to win the player must pop all the bubbles from the level and will lose
 Due to its success, many developers were inspired by it to create their own games. An infinite variety of similar games based on the same mechanics and gameplay can be found. One good example of a successfull Puzzle Bobble inspired game is Snood (1996) which has been used by many organisations to improve and teach afflicted children and awarded with the Shareware industry Award for best action / arcade game (2004).  
 
 #### Market Positioning
-Puzzle Bobble was a game released by Taito Corporation in Japan by the name "Bubble Buster". It was meant to be played on the Taito B System board, a 16-bit arcade system board that was sold by Taito.  
-Later, a NeoGeo version was released to the rest of the world.  
+Puzzle Bobble was a game released by Taito Corporation in Japan by the name "Bubble Buster". It was meant to be played on the Taito B System board, a 16-bit arcade system board that was sold by Taito. Later, a NeoGeo version was released to the rest of the world.  
+  
 With an ESRB K-A rating for all publics, this arcade game was played by many and ended up being a huge success.  
 
 Many sequels of this game have been released from this series that started as a spin-off for the already successfull Bubble Bobble franchise being the last one of them Puzzle Bubble 3D for the N3DS (2011) and Bubblun March for Android (2014).  
