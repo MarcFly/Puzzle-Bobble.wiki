@@ -23,6 +23,7 @@ Many sequels of this game have been released from this series that started as a 
 
 #### Technical Profile
 The Hardware needed to play this game was, originaly, a Taito B Syrstem board of 16-bits and later on the NeoGeo. The title required a main CPU of 12MHz, a main RAM with 32 kb and a color palette of 4096 colors and working with rasterized graphics and the original resolution was 320x224 pixels.  
+    
 The audio was mono for the Taito system and stereo for the NeoGeo system with and 8MHz frequency.  
 The control was simple with an 8-ways joystick and either 3 or 4 buttons depending if you played on the Taito or NeoGeo system respectively.    
 
