@@ -22,10 +22,19 @@ With an ESRB K-A rating for all publics, this arcade game was played by many and
 Many sequels of this game have been released from this series that started as a spin-off for the already successfull Bubble Bobble franchise being the last one of them Puzzle Bubble 3D for the N3DS (2011) and Bubblun March for Android (2014).  
 
 #### Technical Profile
-The Hardware needed to play this game was, originaly, a Taito B Syrstem board of 16-bits and later on the NeoGeo. The title required a main CPU of 12MHz, a main RAM with 32 kb and a color palette of 4096 colors and working with rasterized graphics and the original resolution was 320x224 pixels.  
+The Hardware needed to play this game was, originaly, a Taito B Syrstem board of 16-bits and later on the NeoGeo. The title required a main CPU of 12MHz, a main RAM with 32 kb and a color palette of 4096 colors and working with rasterized bitmap graphics and the original resolution was 320x224 pixels.  
     
 The audio was mono for the Taito system and stereo for the NeoGeo system with and 8MHz frequency.  
 The control was simple with an 8-ways joystick and either 3 or 4 buttons depending if you played on the Taito or NeoGeo system respectively.    
 
 #### History of the Game
-()
+As said previously, this game started as a project by Taito and designed by Seiichi Nakakuki to make another type of games with the same characters and style of Bubble Bobble. It was released in Japan June 1994 to be played on an arcade machine with a Taito B System board. Later, it was released in the rest of the world on December 1994 for the NeoGeo arcade machine.   
+  
+On June 1995, The sequel was released with the name Puzzle Bobble 2 for Japan and Bust-A-Move 2 or Bust-A-Move again for Europe and the United States. It was meant to be played on arcade machines but later the same year, after its seuccess,  it was also released for PlayStation, Sega Saturn, N64 and PC. This game added branching on the campaing so different endings could be achieved depending on players decisions when choosing a branched level. Also a tournament mode was included where the player could play the 2 player mode against the CPU.  
+  
+Later, Puzzle Bobble 2 was re-launched with a new pack of levels and some modifications under the name Puzzle Bobble 2X.  
+  
+On September 1996, Puzzle Bobble 3 (Bust-A-Move 3 on EU and Bust-A-Move '99 on USA) was released. As its predecessor, was firstly played on arcade machines but later ported to Game Boy, N64, Saturn, PC and PlayStation.  
+As the Gameplay refers, some new mechanics were included such as scrolling stages where the player had not only to clean the visible stage but he also had to keep popping bubbles as they descended and the implementation of new kind of bubbles.  
+  
+   
