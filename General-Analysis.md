@@ -33,7 +33,8 @@ As said previously, this game started as a project by Taito and designed by Seii
 On June 1995, The sequel was released with the name Puzzle Bobble 2 for Japan and Bust-A-Move 2 or Bust-A-Move again for Europe and the United States. It was meant to be played on arcade machines but later the same year, after its seuccess,  it was also released for PlayStation, Sega Saturn, N64 and PC.  
 This game added branching on the campaing so different endings could be achieved depending on players decisions when choosing a branched level. Also a tournament mode was included where the player could play the 2 player mode against the CPU.  
   
-Later, Puzzle Bobble 2 was re-launched with a new pack of levels and some modifications under the name Puzzle Bobble 2X.  
+Later, Puzzle Bobble 2 was re-launched with a new pack of levels and some modifications under the name Puzzle Bobble 2X.
+![](http://gamesdbase.com/Media/SYSTEM/Arcade/Title/big/Puzzle_Bobble_2_-_Bust-A-Move_Again_-_1999_-_Taito.jpg)  
   
 On September 1996, Puzzle Bobble 3 (Bust-A-Move 3 on EU and Bust-A-Move '99 on USA) was released. As its predecessor, was firstly played on arcade machines but later ported to Game Boy, N64, Saturn, PC and PlayStation.  
 As the Gameplay refers, some new mechanics were included such as scrolling stages where the player had not only to clean the visible stage but he also had to keep popping bubbles as they descended and the implementation of new kind of bubbles.  
