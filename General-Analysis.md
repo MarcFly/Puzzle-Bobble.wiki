@@ -42,13 +42,13 @@ On **December 1994**, Taito released **Puzzle Bobble 4** for the Taito F3 system
   
 On **1999**, two versions were launched: The NeoGeo Pocket edition **Puzzle Bobble Mini** and the NeoGeo version **Super Puzzle Bobble** and later ported to GameBoy under the name **Bust-A-Move All-Stars** (2001) and to PS2 and PC (2002).  
   
-On **2003**, The game joined the mobile devices and Puzzle Bobble mobile and Puzzle Bobble Vs (Nokia N-Gage) were released by Taito and ,on 2004, Bust-A-Move Deluxe was also launched for PSP. On 2005, Ultra Bust-A-Move (Xbox) and Puzzle Bobble DS (NDS) were also made.  
+On **2003**, The game joined the mobile devices and **Puzzle Bobble mobile and Puzzle Bobble Vs** (Nokia N-Gage) were released by Taito and ,on **2004**, **Bust-A-Move Deluxe** was also launched for PSP. On **2005**, **Ultra Bust-A-Move** (Xbox) and **Puzzle Bobble DS** (NDS) were also made.  
   
-To keep with the success of the PSP version, Ultra Puzzle Bobble Pocket was released on **2006** for the device and, a year later, a Wii version was also launched named Bust-A-Move Bash. Also Bus-A-Move online version was published as well as Bust-A-Move Mobile! as a successor for the Bust-A-Move Mobile version.  
+To keep with the success of the PSP version, **Ultra Puzzle Bobble Pocket** was released on **2006** for the device and, a year later, a Wii version was also launched named **Bust-A-Move Bash**. Also **Bust-A-Move online** version was published as well as **Bust-A-Move Mobile!** as a successor for the Bust-A-Move Mobile version.  
   
-To keep on the Nintendo market, on **2008**, a rather successfull versions were released by the name Space Puzzle Bobble (or Bust-A-Move Galaxy) (NDS), Puzzle Bobble Plus! (WiiWare) and, with the release of 3DS, Puzzle Bobble 3D (Bust-A-Move Universe) for the device (2011). Also a Xbox version came named Puzzle Bobble Live (2009).  
+To keep on the Nintendo market, on **2008**, a rather successfull versions were released by the name **Space Puzzle Bobble** (or Bust-A-Move Galaxy) (NDS), **Puzzle Bobble Plus!** (WiiWare) and, with the release of 3DS, **Puzzle Bobble 3D** (Bust-A-Move Universe) for the device (2011). Also a Xbox version came named **Puzzle Bobble Live** (2009).  
   
-After that, Taito opted to make several games for the **mobile device market** such as Puzzle Bobble (2009), New Puzzle Bobble (iOS)(2011) and Bubblun March (iOS and Android)(2014).
+After that, Taito opted to make several games for the **mobile device market** such as **Puzzle Bobble** (2009), **New Puzzle Bobble** (iOS)(2011) and **Bubblun March** (iOS and Android)(2014).
          
   
  
