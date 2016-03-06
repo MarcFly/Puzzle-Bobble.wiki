@@ -1,6 +1,6 @@
 #### Music
 
-![MUSIC 01](https://raw.githubusercontent.com/Andreu997/Puzzle-Bobble/master/Audio/MUSIC/MUSIC%2001.wav):This is the Neo Geo music that appears when we execute the game.
+[MUSIC 01](https://raw.githubusercontent.com/Andreu997/Puzzle-Bobble/master/Audio/MUSIC/MUSIC%2001.wav):This is the Neo Geo music that appears when we execute the game.
 
 MUSIC 02: This is the song that we can hear in the Title Screen.
 
