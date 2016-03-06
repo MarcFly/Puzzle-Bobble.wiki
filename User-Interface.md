@@ -52,3 +52,7 @@ On the Top Scores screen we can see the title “BEST 5” on top of the screen.
 When you complete the 30 levels of Puzzle Bobble, the final screen is displayed. In the final screen we can find the word “CONGRATULATIONS” in green with a blue contour. The background is black and below we can find the sentence “YOU HAVE CLEARED ALL ROUNDS!!” in white. After this, we will see the credits screen.
 
 ![](https://raw.githubusercontent.com/Andreu997/Puzzle-Bobble/master/Screenshots/UI/final%20screen.JPG)
+  
+#### Multiplayer  
+  
+()
