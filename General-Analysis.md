@@ -25,9 +25,8 @@ Many sequels of this game have been released from this series that started as a 
 The **Hardware needed** to play this game was, originaly, a **Taito B System board** of 16-bits and later on the **NeoGeo**. The title required a main CPU of 12MHz, a main RAM with 32 kb and a color palette of 4096 colors and working with rasterized bitmap graphics and the original resolution was 320x224 pixels.  
     
 The audio was mono for the Taito system and stereo for the NeoGeo system with and 8MHz frequency.  
-The control was simple with an 8-ways joystick and either 3 or 4 buttons depending if you played on the Taito or NeoGeo system respectively.    
-
-![NeoGeo Arcade](https://upload.wikimedia.org/wikipedia/commons/thumb/d/d5/Neo_Geo_full_on.png/200px-Neo_Geo_full_on.png)  
+The control was simple with an 8-ways joystick and either 3 or 4 buttons depending if you played on the Taito or NeoGeo system respectively. ![NeoGeo Arcade](https://upload.wikimedia.org/wikipedia/commons/thumb/d/d5/Neo_Geo_full_on.png/200px-Neo_Geo_full_on.png)  
+      
   
 #### History of the Game
 Puzzle Bobble is a franchise with many titles and a long history.  
@@ -42,7 +41,7 @@ Later, Puzzle Bobble 2 was re-launched with a new pack of levels and some modifi
 On **September 1996**, **Puzzle Bobble 3** (**Bust-A-Move 3** on EU and **Bust-A-Move '99** on USA) was released. As its predecessor, was firstly played on arcade machines but later ported to Game Boy, N64, Saturn, PC and PlayStation.  
 As the Gameplay refers, some new mechanics were included such as scrolling stages where the player had not only to clean the visible stage but he also had to keep popping bubbles as they descended and the implementation of new kind of bubbles.  
   
-On **December 1994**, Taito released **Puzzle Bobble 4** for the Taito F3 system on arcade and the NeoGeo. It added a lot of game modes such as Challenge mode or and Editing mode.  
+On **December 1994**, Taito released **Puzzle Bobble 4** for the Taito F3 system on arcade and the NeoGeo. It added a lot of game modes such as Challenge mode or and Editing mode. ![PB4](http://www.arcade-museum.com/images/118/1181242154173.png)  
   
 On **1999**, two versions were launched: The NeoGeo Pocket edition **Puzzle Bobble Mini** and the NeoGeo version **Super Puzzle Bobble** and later ported to GameBoy under the name **Bust-A-Move All-Stars** (2001) and to PS2 and PC (2002).  
   
