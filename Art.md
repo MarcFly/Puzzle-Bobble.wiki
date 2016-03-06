@@ -60,12 +60,3 @@ Levels 28-30
 
 ![BG10](https://raw.githubusercontent.com/Andreu997/Puzzle-Bobble/master/Sprites/Backgrounds/Background%2028-30.bmp)
 ![Bor10](https://raw.githubusercontent.com/Andreu997/Puzzle-Bobble/master/Sprites/Backgrounds/Borders%2028-30.bmp)  
-  
-1-![red](https://github.com/Andreu997/Puzzle-Bobble/blob/master/Sprites/Monsters/Red.png)  
-2-![yellow](https://github.com/Andreu997/Puzzle-Bobble/blob/master/Sprites/Monsters/Yellow.png)  
-3-![green](https://github.com/Andreu997/Puzzle-Bobble/blob/master/Sprites/Monsters/Green.png)  
-4-  
-5-  
-6-  
-7-  
-8-  
