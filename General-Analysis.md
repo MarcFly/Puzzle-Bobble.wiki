@@ -25,9 +25,9 @@ Many sequels of this game have been released from this series that started as a 
 The **Hardware needed** to play this game was, originaly, a **Taito B System board** of 16-bits and later on the **NeoGeo**. The title required a main CPU of 12MHz, a main RAM with 32 kb and a color palette of 4096 colors and working with rasterized bitmap graphics and the original resolution was 320x224 pixels.  
     
 The audio was mono for the Taito system and stereo for the NeoGeo system with and 8MHz frequency.  
-The control was simple with an 8-ways joystick and either 3 or 4 buttons depending if you played on the Taito or NeoGeo system respectively. ![NeoGeo Arcade](https://upload.wikimedia.org/wikipedia/commons/thumb/d/d5/Neo_Geo_full_on.png/200px-Neo_Geo_full_on.png)  
-      
-  
+The control was simple with an 8-ways joystick and either 3 or 4 buttons depending if you played on the Taito or NeoGeo system respectively.   
+![NeoGeo Arcade](https://upload.wikimedia.org/wikipedia/commons/thumb/d/d5/Neo_Geo_full_on.png/200px-Neo_Geo_full_on.png)    
+
 #### History of the Game
 Puzzle Bobble is a franchise with many titles and a long history.  
   
