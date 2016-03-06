@@ -10,9 +10,8 @@ There are 8 different enemies:
 -Beluga (a.k.a. Blubba) / Monsta in the purple.  
 -Coiley (a.k.a. Bonnie-bo) / Banebou in the orange.  
 -Incendo / Hidegonsu in the black.  
--Stoner (a.k.a. Boris) / Mighta in the white.
+-Stoner (a.k.a. Boris) / Mighta in the white.  
   
-![red](https://github.com/Andreu997/Puzzle-Bobble/blob/master/Sprites/Monsters/Red.png)  
 
 It was the first game of the Bust-A-Move series than soon took off turning into multiple clones and sequels.
 
