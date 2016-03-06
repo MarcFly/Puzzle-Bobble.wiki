@@ -10,7 +10,7 @@ For the sake of creating our game, we have taken the a similar approach to each 
 
 ![](https://raw.githubusercontent.com/Andreu997/Puzzle-Bobble/master/Screenshots/Levels/Level%201.bmp)
 
-In THis first level the need to make groups of bubble in order to pass onto the next level is the most evident trait, making it the most basic rule in order to win it. With the clear agroupation of balls in different sets of colors it just lets you shoot towards them and see what happens.
+In this first level the need to make groups of bubble in order to pass onto the next level is the most evident trait, making it the most basic rule in order to win it. With the clear agroupation of balls in different sets of colors it just lets you shoot towards them and see what happens.
 
 **Level 2**
 
@@ -22,6 +22,8 @@ For this second level, the balls are put in a line right towerds the limit which
 
 ![](https://raw.githubusercontent.com/Andreu997/Puzzle-Bobble/master/Screenshots/Levels/Level%203.bmp)
 
+The third level is the one that finishes what would be the tutorial introducing us to the most important mechanic of the game, which would be proper target selection while taking into account the ball that we will have available next turn. The display of the balls is rather simple, without beign in early danger of loss by reaching the limit but the balls are put in a way that makes every shot count.
 
+After these tutorial stages, the levels just keep increasing the difficulty with more complex disposition of the balls but all the main elements needed in order to keep advancing in the game are already shown.
 #### Gameplay
 ()
