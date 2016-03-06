@@ -38,4 +38,12 @@ The third level is the one that finishes what would be the tutorial introducing 
 
 After these tutorial stages, the levels just keep increasing the difficulty with more complex disposition of the balls but all the main elements needed in order to keep advancing in the game are already shown.
 #### Gameplay
-()
+
+The main traits of the games is the puzzle approach, different than the main saga Bubble Bobble. The stage is set with a prearranged pattern of bubbles which have to be cleared, making them either pop or fall by making groups of 3 bubbles of the same color. To do that you have the 'pointer' which is the device used to fire bubbles to the bubbles set. Each bubble that will be shot next time is chosen completely randomly between the colours of the bubbles left in the screen. But if the bubbles are not cleared at some point of time they will reach the limit line near the pointer and the game will be over.
+
+The bubbles follow a straight line with the possibility of bouncing off the side walls, but colliding and sticking to other bubbles or the top wall. As previously said, when 3 or more bubbles of the same colour get stuck, they pop, being removed from the field and giving a specific amount of points.
+
+After a set amount of shots for each level and amount of colours remaining, the height of the ceiling decreases, making it easier for the bubbles to reach the limit line. The closer the bubbles get to the limit, the faster the music is played in order to put the player in a hurry.
+
+If the player remains idle for a too many time, the pointer will automatically fire the bubbles in the last direction set. But it does not come without a warning, the bubble dragons will warn you of the lack of time and then go into a countdown from 5.
+
