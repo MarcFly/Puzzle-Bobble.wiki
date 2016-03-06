@@ -43,8 +43,8 @@ Puzzle Booble is an arcade puzzle video game in 2D for one or two players which 
     **Fx**
 
 ###[5- Art](https://github.com/Andreu997/Puzzle-Bobble/wiki/Art)
-    **Level art**
+   **Level art**
 
-    **Sprites**
+   **Sprites**
 
-    **Backgrounds and Borders**
+   **Backgrounds and Borders**
