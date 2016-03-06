@@ -11,4 +11,6 @@ Here is an image with all the sprites used in the game:
 #### Background
 This ones are the 10 different backgrounds of the game:  
   
+  
+Levels 1-3
 ![BG1](https://raw.githubusercontent.com/Andreu997/Puzzle-Bobble/master/Sprites/Backgrounds/Background%201-3.bmp)
