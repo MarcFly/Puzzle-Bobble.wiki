@@ -41,7 +41,7 @@ Later, Puzzle Bobble 2 was re-launched with a new pack of levels and some modifi
 On **September 1996**, **Puzzle Bobble 3** (**Bust-A-Move 3** on EU and **Bust-A-Move '99** on USA) was released. As its predecessor, was firstly played on arcade machines but later ported to Game Boy, N64, Saturn, PC and PlayStation.  
 As the Gameplay refers, some new mechanics were included such as scrolling stages where the player had not only to clean the visible stage but he also had to keep popping bubbles as they descended and the implementation of new kind of bubbles.  
   
-On **December 1994**, Taito released **Puzzle Bobble 4** for the Taito F3 system on arcade and the NeoGeo. It added a lot of game modes such as Challenge mode or and Editing mode. ![PB4](http://www.arcade-museum.com/images/118/1181242154173.png)  
+On **December 1994**, Taito released **Puzzle Bobble 4** for the Taito F3 system on arcade and the NeoGeo. It added a lot of game modes such as Challenge mode or and Editing mode. ![PB4](http://www.arcade-museum.com/images/118/1181242154173.png) ![](http://www.arcade-museum.com/images/118/1181242154179.png)  
   
 On **1999**, two versions were launched: The NeoGeo Pocket edition **Puzzle Bobble Mini** and the NeoGeo version **Super Puzzle Bobble** and later ported to GameBoy under the name **Bust-A-Move All-Stars** (2001) and to PS2 and PC (2002).  
   
