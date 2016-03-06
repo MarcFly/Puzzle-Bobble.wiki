@@ -66,3 +66,5 @@ For each bubble you pop, you are awarded 10 points without any type of scaling f
 ![](https://raw.githubusercontent.com/Andreu997/Puzzle-Bobble/master/Screenshots/Gameplay/pop%20%26%20score.bmp)
 
 There are also bonus points awarded for clearing the level in a specific amount of time. The starting bonus is 50.000 points that after 5 sec will start decaying until the 65 second mark is reached from where no bonus points will be awarded to the player.
+
+For the multiplayer, the controls and mechanics remain the same, but the objective is rather different. The stage is set with a random set of bubbles, identical for both players which will be pushed down every each 16 shots, and bring more bubble to the stage. The winner is the one that will keep playing the game afterwards. The score obtained during the competition does not add to the total score of the run through the puzzles, and the score system remains the same as before.
