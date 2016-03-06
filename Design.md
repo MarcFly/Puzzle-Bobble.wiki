@@ -3,14 +3,18 @@ Puzzle Bobble: Bust-A-Move is a spin-off puzzle game of the Bubble Bobble saga, 
   
 There are 8 different enemies:
 
--Super Socket / Invader is the one trapped in the red bubble. ![red](https://github.com/Andreu997/Puzzle-Bobble/blob/master/Sprites/Monsters/Red1.png)  
--Hullaballoon(a.k.a. Boaboa) / Pulpul is in the yellow bubble. ![yellow](https://github.com/Andreu997/Puzzle-Bobble/blob/master/Sprites/Monsters/Yellow1.png)  
--Willy Whistle(a.k.a. Bonner) / Drunk lies in the green one. ![green](https://github.com/Andreu997/Puzzle-Bobble/blob/master/Sprites/Monsters/Green1.png)  
+-Super Socket / Invader is the one trapped in the red bubble.  
+-Hullaballoon(a.k.a. Boaboa) / Pulpul is in the yellow bubble.  
+-Willy Whistle(a.k.a. Bonner) / Drunk lies in the green one.  
 -Bubble Buster(a.k.a. Benzo) / Zen-Chan in the blue.  
 -Beluga (a.k.a. Blubba) / Monsta in the purple.  
 -Coiley (a.k.a. Bonnie-bo) / Banebou in the orange.  
 -Incendo / Hidegonsu in the black.  
 -Stoner (a.k.a. Boris) / Mighta in the white.  
+  
+![red](https://github.com/Andreu997/Puzzle-Bobble/blob/master/Sprites/Monsters/Red1.png)
+![yellow](https://github.com/Andreu997/Puzzle-Bobble/blob/master/Sprites/Monsters/Yellow1.png)
+![green](https://github.com/Andreu997/Puzzle-Bobble/blob/master/Sprites/Monsters/Green1.png)
   
 
 It was the first game of the Bust-A-Move series than soon took off turning into multiple clones and sequels.
