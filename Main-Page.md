@@ -47,4 +47,4 @@ Puzzle Booble is an arcade puzzle video game in 2D for one or two players which 
 
 * **Sprites**
 
-* **Backgrounds**
+* **Backgrounds and Borders**
