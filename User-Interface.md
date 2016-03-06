@@ -55,4 +55,4 @@ When you complete the 30 levels of Puzzle Bobble, the final screen is displayed.
   
 #### Multiplayer  
   
-()
+![](https://raw.githubusercontent.com/Andreu997/Puzzle-Bobble/master/Images/pbobblen8.bmp) ![](https://raw.githubusercontent.com/Andreu997/Puzzle-Bobble/master/Images/pbobblen7.bmp) ![](https://raw.githubusercontent.com/Andreu997/Puzzle-Bobble/master/Images/pbobblen6.bmp)
