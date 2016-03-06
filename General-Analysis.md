@@ -29,7 +29,8 @@ The control was simple with an 8-ways joystick and either 3 or 4 buttons dependi
   
 ![NeoGeo Arcade](https://upload.wikimedia.org/wikipedia/commons/thumb/d/d5/Neo_Geo_full_on.png/200px-Neo_Geo_full_on.png)   ![Taito B System](https://raw.githubusercontent.com/Andreu997/Puzzle-Bobble/master/Images/TaitBSystem.jpg)
   
-    
+   
+   
 
 #### History of the Game
 Puzzle Bobble is a franchise with many titles and a long history.  
