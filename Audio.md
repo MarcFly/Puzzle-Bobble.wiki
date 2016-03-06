@@ -38,7 +38,7 @@
 
 [SFX 10](https://github.com/Andreu997/Puzzle-Bobble/blob/master/Audio/SFX/SFX%2010.wav): This is the sound that is played in the title screen when a dinosaur flies and crosses the screen.
 
-[SFX 11](https://github.com/Andreu997/Puzzle-Bobble/blob/master/Audio/SFX/SFX%2011.wav): This is the sound that the dinosaurs make when you start a level. It is something like “EEE GOO!”.
+[SFX 11](https://github.com/Andreu997/Puzzle-Bobble/blob/master/Audio/SFX/SFX%2011.wav): This is the sound that the dinosaurs make when you start a level. It is something like “HERE WE GO!”.
 
 [SFX 12](https://github.com/Andreu997/Puzzle-Bobble/blob/master/Audio/SFX/SFX%2012.wav): This is the sound that we hear when the dinosaurs jump in the title screen.
 
