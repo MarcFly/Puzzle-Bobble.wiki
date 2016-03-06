@@ -62,4 +62,4 @@ Levels 28-30
 ![Bor10](https://raw.githubusercontent.com/Andreu997/Puzzle-Bobble/master/Sprites/Backgrounds/Borders%2028-30.bmp)  
   
 Multiplayer (The background in this mode is chosen when the player enters in multiplayer, for example, if the player is in a level between 1-3 when choose to play multiplayer, the background displayed is one similar to those levels but duplicated. If the player does so when is between the levels 4-6 that background would be displayed, etc.)  
-![BGm](![BG10](https://raw.githubusercontent.com/Andreu997/Puzzle-Bobble/master/Sprites/Backgrounds/Background%2028-30.bmp))
+![BGm](https://raw.githubusercontent.com/Andreu997/Puzzle-Bobble/master/Images/pbobblen7.bmp)
