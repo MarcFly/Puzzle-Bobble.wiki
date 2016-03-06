@@ -7,44 +7,44 @@ This game is being developed by the Brony Team, consisting of Carlos Martínez a
 Puzzle Booble is an arcade puzzle video game in 2D for one or two players which consists in clearing levels and getting the higher score possible. For doing so, the player/s must control a device that launches diferent color balls (intended to be bubbles), and gather 3 or more of the same color.
 
 ### [1- General analysis](https://github.com/Andreu997/Puzzle-Bobble/wiki/General-Analysis)
-  **Genre**
+    **Genre**
 
-  **Similar Games**
+    **Similar Games**
 
-  **Market positioning**
+    **Market positioning**
 
-  **Technical profile**
+    **Technical profile**
 
-  **History of the Game**
+    **History of the Game**
 
 ### [2- Design](https://github.com/Andreu997/Puzzle-Bobble/wiki/Design)
-  **Narrative Structures**
+    **Narrative Structures**
 
-  **Analysis of each level**
+    **Analysis of each level**
 
-  **Gameplay**
+    **Gameplay**
 
 ### [3- User Interface](https://github.com/Andreu997/Puzzle-Bobble/wiki/User-Interface)
-  **Levels**
+    **Levels**
 
-  **Title Screen**
+    **Title Screen**
 
-  **Level Completed**
+    **Level Completed**
 
-  **Continue?**
+    **Continue?**
 
-  **Top Scores**
+    **Top Scores**
 
-  **Final Screen**
+    **Final Screen**
 
 ### [4- Audio](https://github.com/Andreu997/Puzzle-Bobble/wiki/Audio)
-  **Music**
+    **Music**
 
-  **Fx**
+    **Fx**
 
 ###[5- Art](https://github.com/Andreu997/Puzzle-Bobble/wiki/Art)
-  **Level art**
+    **Level art**
 
-  **Sprites**
+    **Sprites**
 
-  **Backgrounds and Borders**
+    **Backgrounds and Borders**
