@@ -63,6 +63,6 @@ If the player remains idle for a too many time, the pointer will automatically f
 
 For each bubble you pop, you are awarded 10 points without any type of scaling factor besides the amount of bubbles. But the bubble that are dropped when the other ones that were holding them get popped follow a different formula: 10 * 2 ^ Bubbles dropped (colour does not matter here). This is the most effective way of getting the highest strings of scores, being it a maximum of 17 dropped balls at each level (1.310.720 points) with few exceptions at different levels.
 
-https://raw.githubusercontent.com/Andreu997/Puzzle-Bobble/master/Screenshots/Gameplay/pop%20%26%20score.bmp
+![](https://raw.githubusercontent.com/Andreu997/Puzzle-Bobble/master/Screenshots/Gameplay/pop%20%26%20score.bmp)
 
 There are also bonus points awarded for clearing the level in a specific amount of time. The starting bonus is 50.000 points that after 5 sec will start decaying until the 65 second mark is reached from where no bonus points will be awarded to the player.
