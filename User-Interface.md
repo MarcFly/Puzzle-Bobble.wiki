@@ -1,4 +1,4 @@
-#### In game
+#### In Game
 
 As you reach further into the game, advancing through the levels, 
 Eventhough each level changes the patterns and colours of the bubbles and the background, the layout remains identical for evey single one of them with 5 major areas where the game is displayed:
@@ -54,5 +54,6 @@ When you complete the 30 levels of Puzzle Bobble, the final screen is displayed.
 ![](https://raw.githubusercontent.com/Andreu997/Puzzle-Bobble/master/Screenshots/UI/final%20screen.JPG)
   
 #### Multiplayer  
-  
-![](https://raw.githubusercontent.com/Andreu997/Puzzle-Bobble/master/Images/pbobblen8.bmp) ![](https://raw.githubusercontent.com/Andreu997/Puzzle-Bobble/master/Images/pbobblen7.bmp) ![](https://raw.githubusercontent.com/Andreu997/Puzzle-Bobble/master/Images/pbobblen6.bmp)
+  In the two-player mode, the user interface is similar to the single player one but with the difference that is duplicated and mirrored in both sides so both player can have an independent score, bubbles, and bubbles popped counter.  
+
+![](https://raw.githubusercontent.com/Andreu997/Puzzle-Bobble/master/Images/pbobblen8.bmp)
