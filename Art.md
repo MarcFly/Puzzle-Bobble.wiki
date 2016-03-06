@@ -5,6 +5,7 @@ There is no many things to talk about the art of the game, as commented in the [
 
 #### Sprites
 Here is an image with all the sprites used in the game:  
+  
 ![sprites](https://github.com/Andreu997/Puzzle-Bobble/blob/master/Sprites/Game%20Sprites%20JPG.jpg)
 
 #### Background
