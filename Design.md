@@ -15,6 +15,11 @@ There are 8 different enemies:
 ![red](https://github.com/Andreu997/Puzzle-Bobble/blob/master/Sprites/Monsters/Red1.png)
 ![yellow](https://github.com/Andreu997/Puzzle-Bobble/blob/master/Sprites/Monsters/Yellow1.png)
 ![green](https://github.com/Andreu997/Puzzle-Bobble/blob/master/Sprites/Monsters/Green1.png)
+![blue](https://github.com/Andreu997/Puzzle-Bobble/blob/master/Sprites/Monsters/Blue1.png)
+![purple](https://github.com/Andreu997/Puzzle-Bobble/blob/master/Sprites/Monsters/Purple1.png)
+![orange](https://github.com/Andreu997/Puzzle-Bobble/blob/master/Sprites/Monsters/Orange1.png)
+![black](https://github.com/Andreu997/Puzzle-Bobble/blob/master/Sprites/Monsters/Black1.png)
+![white](https://github.com/Andreu997/Puzzle-Bobble/blob/master/Sprites/Monsters/White1.png)
   
 
 It was the first game of the Bust-A-Move series than soon took off turning into multiple clones and sequels.
