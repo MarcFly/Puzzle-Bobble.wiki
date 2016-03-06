@@ -1,6 +1,6 @@
 ##Welcome to the Puzzle-Bobble wiki!
 
-This game is being developed by the Brony Team, consisting of Carlos Martínez as the QA tester, Pau Olivé taking the role of main coder, Andreu Sacasas dealing with the management of the project and Marc Torres who takes car of art & design.
+This game is being developed by the Brony Team, consisting of Carlos Martínez as the QA tester, Pau Olivé taking the role of main coder, Andreu Sacasas dealing with the management of the project and Marc Torres who takes care of art & design.
 
 ![title screenshot](https://github.com/Andreu997/Puzzle-Bobble/blob/master/Screenshots/Intro_Screenshot.jpg)
 
