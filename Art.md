@@ -9,4 +9,6 @@ Here is an image with all the sprites used in the game:
 ![sprites](https://github.com/Andreu997/Puzzle-Bobble/blob/master/Sprites/Game%20Sprites%20JPG.jpg)
 
 #### Background
-There is a total of 10 backgrounds in the game:
+This ones are the 10 different backgrounds of the game:  
+  
+![BG1](https://raw.githubusercontent.com/Andreu997/Puzzle-Bobble/master/Sprites/Backgrounds/Background%201-3.bmp)
