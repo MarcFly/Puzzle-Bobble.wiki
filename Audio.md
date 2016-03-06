@@ -1,3 +1,5 @@
+All the audio links in this page are for downloading the WAV file of each Music/FX file
+
 #### Music
 
 [MUSIC 01](https://github.com/Andreu997/Puzzle-Bobble/blob/master/Audio/MUSIC/MUSIC%2001.wav):This is the Neo Geo music that appears when we execute the game.
