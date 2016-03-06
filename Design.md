@@ -1,5 +1,19 @@
 #### Narrative structure
-Puzzle Bobble: Bust-A-Move is a spin-off puzzle game of the Bubble Bobble saga, in which with the help of the dinosaurs Bub and Bob we must shoot bubbles into pairs of three in order to advancing into the levels. It was the first game of the Bust-A-Move series than soon took off turning into multiple clones and sequels.
+Puzzle Bobble: Bust-A-Move is a spin-off puzzle game of the Bubble Bobble saga, in which with the help of the dinosaurs Bub and Bob we must shoot bubbles into pairs of three in order to advancing into the levels. The bubbles have the enemies of the arcade game Bubble Bobble trapped inside, and when the player pops any, they fly out.
+  
+There are 8 different enemies;
+
+-Super Socket / Invader is the one trapped in the red bubble.
+-Hullaballoon(a.k.a. Boaboa) / Pulpul is in the yellow bubble.
+-Willy Whistle(a.k.a. Bonner) / Drunk lies in the green one.
+-Bubble Buster(a.k.a. Benzo) / Zen-Chan in the blue.
+-Beluga (a.k.a. Blubba) / Monsta in the purple.
+-Coiley (a.k.a. Bonnie-bo) / Banebou in the orange.
+-Incendo / Hidegonsu in the black.
+-Stoner (a.k.a. Boris) / Mighta int the white.
+  
+
+It was the first game of the Bust-A-Move series than soon took off turning into multiple clones and sequels.
 
 #### Analysis of each level
 For the sake of creating our game, we have taken the a similar approach to each set of levels, which can be appreciated thanks to the change of background every 3 of them. During the first 3 stages of the game the basic mechanics of the game are shown indirectly, making it impossible to get through them without using the intended mechanic for each level.
