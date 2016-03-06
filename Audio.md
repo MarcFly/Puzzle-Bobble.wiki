@@ -16,7 +16,7 @@ MUSIC 07: This is the music that is played in the Final Credits screen.
 
 MUSIC 08: This is the song that we can hear when we play in the Multiplayer Mode.
 
-#### Fx
+#### SFX
 
 SFX 01: This is the sound that is played when we throw a bobble.
 
