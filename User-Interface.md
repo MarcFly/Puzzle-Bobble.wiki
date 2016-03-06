@@ -1,4 +1,4 @@
-#### Levels
+#### In game
 
 As you reach further into the game, advancing through the levels, 
 Eventhough each level changes the patterns and colours of the bubbles and the background, the layout remains identical for evey single one of them with 5 major areas where the game is displayed:
