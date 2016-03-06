@@ -33,30 +33,30 @@ Levels 10-12
   
 Levels 13-15  
 
-![BG5](https://raw.githubusercontent.com/Andreu997/Puzzle-Bobble/master/Sprites/Backgrounds/Background%201-3.bmp)
-![Bor5](https://raw.githubusercontent.com/Andreu997/Puzzle-Bobble/master/Sprites/Backgrounds/Borders%201-3.bmp)  
+![BG5](https://raw.githubusercontent.com/Andreu997/Puzzle-Bobble/master/Sprites/Backgrounds/Background%2013-15.bmp)
+![Bor5](https://raw.githubusercontent.com/Andreu997/Puzzle-Bobble/master/Sprites/Backgrounds/Borders%2013-15.bmp)  
   
 Levels 16-18  
 
-![BG6](https://raw.githubusercontent.com/Andreu997/Puzzle-Bobble/master/Sprites/Backgrounds/Background%201-3.bmp)
-![Bor6](https://raw.githubusercontent.com/Andreu997/Puzzle-Bobble/master/Sprites/Backgrounds/Borders%201-3.bmp)  
+![BG6](https://raw.githubusercontent.com/Andreu997/Puzzle-Bobble/master/Sprites/Backgrounds/Background%2016-18.bmp)
+![Bor6](https://raw.githubusercontent.com/Andreu997/Puzzle-Bobble/master/Sprites/Backgrounds/Borders%2016-18.bmp)  
   
 Levels 19-21  
 
-![BG7](https://raw.githubusercontent.com/Andreu997/Puzzle-Bobble/master/Sprites/Backgrounds/Background%201-3.bmp)
-![Bor7](https://raw.githubusercontent.com/Andreu997/Puzzle-Bobble/master/Sprites/Backgrounds/Borders%201-3.bmp)  
+![BG7](https://raw.githubusercontent.com/Andreu997/Puzzle-Bobble/master/Sprites/Backgrounds/Background%2019-21.bmp)
+![Bor7](https://raw.githubusercontent.com/Andreu997/Puzzle-Bobble/master/Sprites/Backgrounds/Borders%2019-21.bmp)  
   
 Levels 22-24  
 
-![BG8](https://raw.githubusercontent.com/Andreu997/Puzzle-Bobble/master/Sprites/Backgrounds/Background%201-3.bmp)
-![Bor8](https://raw.githubusercontent.com/Andreu997/Puzzle-Bobble/master/Sprites/Backgrounds/Borders%201-3.bmp)  
+![BG8](https://raw.githubusercontent.com/Andreu997/Puzzle-Bobble/master/Sprites/Backgrounds/Background%2022-24.bmp)
+![Bor8](https://raw.githubusercontent.com/Andreu997/Puzzle-Bobble/master/Sprites/Backgrounds/Borders%2022-24.bmp)  
   
 Levels 25-27  
 
-![BG9](https://raw.githubusercontent.com/Andreu997/Puzzle-Bobble/master/Sprites/Backgrounds/Background%201-3.bmp)
-![Bor9](https://raw.githubusercontent.com/Andreu997/Puzzle-Bobble/master/Sprites/Backgrounds/Borders%201-3.bmp)  
+![BG9](https://raw.githubusercontent.com/Andreu997/Puzzle-Bobble/master/Sprites/Backgrounds/Background%2025-27.bmp)
+![Bor9](https://raw.githubusercontent.com/Andreu997/Puzzle-Bobble/master/Sprites/Backgrounds/Borders%2025-27.bmp)  
   
 Levels 28-30  
 
-![BG10](https://raw.githubusercontent.com/Andreu997/Puzzle-Bobble/master/Sprites/Backgrounds/Background%201-3.bmp)
-![Bor10](https://raw.githubusercontent.com/Andreu997/Puzzle-Bobble/master/Sprites/Backgrounds/Borders%201-3.bmp)  
+![BG10](https://raw.githubusercontent.com/Andreu997/Puzzle-Bobble/master/Sprites/Backgrounds/Background%2028-30.bmp)
+![Bor10](https://raw.githubusercontent.com/Andreu997/Puzzle-Bobble/master/Sprites/Backgrounds/Borders%2028-30.bmp)  
