@@ -13,4 +13,4 @@ Eventhough each level changes the patterns and colours of the bubbles and the ba
 
 **[4] - Level information:** In this part the amount of points given by each explosion of bubbles is shown, which will add up to the total score also displayed. At the very top you have the player that is currently playing the level (Player 1 or Player 2).
 
-**[5] - Background:** Not really more to say, the background is just still mosaic that changes every 3 levels.
+**[5] - Background:** Not really more to say, the background is just a still mosaic that changes every 3 levels.
