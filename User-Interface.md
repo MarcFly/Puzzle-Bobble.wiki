@@ -53,7 +53,10 @@ When you complete the 30 levels of Puzzle Bobble, the final screen is displayed.
 
 ![](https://raw.githubusercontent.com/Andreu997/Puzzle-Bobble/master/Screenshots/UI/final%20screen.JPG)
   
-#### Multiplayer  
+#### Multiplayer
+When the 2 player button is pressed, Text will pop-up saying "HERE COMES A CHALLENGER" and the two player mode will be started.  
+![](https://raw.githubusercontent.com/Andreu997/Puzzle-Bobble/master/Screenshots/pbobblen8.bmp)  
+   
   In the two-player mode, the user interface as well as the puzzle area is similar to the single player one but with the difference that is duplicated and mirrored in both sides so both player can have an independent stage, score, next-bubble interface and bubbles popped counter.  
 
 ![](https://raw.githubusercontent.com/Andreu997/Puzzle-Bobble/master/Images/pbobblen8.bmp)
