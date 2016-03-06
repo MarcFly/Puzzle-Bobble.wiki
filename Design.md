@@ -4,8 +4,8 @@ Puzzle Bobble: Bust-A-Move is a spin-off puzzle game of the Bubble Bobble saga, 
 There are 8 different enemies:
 
 -Super Socket / Invader is the one trapped in the red bubble.  
--Hullaballoon(a.k.a. Boaboa) / Pulpul is in the yellow bubble.  
--Willy Whistle(a.k.a. Bonner) / Drunk lies in the green one.  
+-Hullaballoon(a.k.a. Boaboa) / Pulpul is in the yellow one.  
+-Willy Whistle(a.k.a. Bonner) / Drunk in the green.  
 -Bubble Buster(a.k.a. Benzo) / Zen-Chan in the blue.  
 -Beluga (a.k.a. Blubba) / Monsta in the purple.  
 -Coiley (a.k.a. Bonnie-bo) / Banebou in the orange.  
