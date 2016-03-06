@@ -37,7 +37,7 @@ When you die in a level without scoring one of the 5 best punctuations of the ga
 
 ![](https://raw.githubusercontent.com/Andreu997/Puzzle-Bobble/master/Screenshots/UI/zzz_%20continue.jpg)
 
-### Top Scores
+#### Top Scores
 
 When you die, if your score is one of the best 5, instead of going to the Continue screen, you are sent to the Name Entry screen. In the Name entry screen, we can find the sentence “NAME ENTRY” at the top of the screen in yellow. Also we are going to find the position we have achieved (“RANK X” being X the position) in green, our score (“SCORE X” being X our score) in cyan and the round where we have died (“ROUND X” being X the round). Then, at the bottom we can find the sentence “YOUR NAME” in pink and underneath this we have the option to type 3 letters as our name. Below every letter there is a dinosaur stopped but doing an animation. To type our name we have 20 seconds. After the 20 seconds, the name will be filled with A’s and all the letters will disappear doing a looping animation in the screen. Then we will see the Top Scores screen.
 
@@ -45,7 +45,7 @@ On the Top Scores screen we can see the title “BEST 5” on top of the screen.
 
 ![](https://raw.githubusercontent.com/Andreu997/Puzzle-Bobble/master/Screenshots/UI/zzz_%20top%20scores.jpg)
 
-### Final Screen
+#### Final Screen
 
 
 When you complete the 30 levels of Puzzle Bobble, the final screen is displayed. In the final screen we can find the word “CONGRATULATIONS” in green with a blue contour. The background is black and below we can find the sentence “YOU HAVE CLEARED ALL ROUNDS!!” in white. After this, we will see the credits screen.
