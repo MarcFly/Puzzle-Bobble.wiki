@@ -60,3 +60,7 @@ When the 2 player button is pressed, Text will pop-up saying "HERE COMES A CHALL
   In the two-player mode, the user interface as well as the puzzle area is similar to the single player one but with the difference that is duplicated and mirrored in both sides so both player can have an independent stage, score, next-bubble interface and bubbles popped counter.  
 
 ![](https://raw.githubusercontent.com/Andreu997/Puzzle-Bobble/master/Images/pbobblen8.bmp)
+
+When one of the 2 players wins, two pop-ups appear saying "WON" and "LOST" each one appearing on the winner and loser half. After that, the game will take on from the stage it was left but winner will be the one playing and the character and the positioning of the interface will be the same as the one that had in the 2 player mode.
+
+![](https://raw.githubusercontent.com/Andreu997/Puzzle-Bobble/master/Screenshots/LOSTWON.bmp) ![](https://raw.githubusercontent.com/Andreu997/Puzzle-Bobble/master/Screenshots/2playerwin.bmp)  
