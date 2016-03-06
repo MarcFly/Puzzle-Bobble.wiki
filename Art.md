@@ -1,10 +1,8 @@
-()
-
-#### Mood analysis
+#### Level art
 ()
 
 #### Sprites
 ()
 
-#### Level art
+#### Background
 ()
