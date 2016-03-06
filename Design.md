@@ -53,10 +53,16 @@ The main traits of the games is the puzzle approach, different than the main sag
 
 The bubbles follow a straight line with the possibility of bouncing off the side walls, but colliding and sticking to other bubbles or the top wall. As previously said, when 3 or more bubbles of the same colour get stuck, they pop, being removed from the field and giving a specific amount of points.
 
+![](https://raw.githubusercontent.com/Andreu997/Puzzle-Bobble/master/Screenshots/Gameplay/Rebot.bmp)
+
 After a set amount of shots for each level and amount of colours remaining, the height of the ceiling decreases, making it easier for the bubbles to reach the limit line. The closer the bubbles get to the limit, the faster the music is played in order to put the player in a hurry.
+
+![](https://github.com/Andreu997/Puzzle-Bobble/blob/master/Screenshots/Gameplay/Ceiling%20down%20hurry.bmp)
 
 If the player remains idle for a too many time, the pointer will automatically fire the bubbles in the last direction set. But it does not come without a warning, the bubble dragons will warn you of the lack of time and then go into a countdown from 5.
 
 For each bubble you pop, you are awarded 10 points without any type of scaling factor besides the amount of bubbles. But the bubble that are dropped when the other ones that were holding them get popped follow a different formula: 10 * 2 ^ Bubbles dropped (colour does not matter here). This is the most effective way of getting the highest strings of scores, being it a maximum of 17 dropped balls at each level (1.310.720 points) with few exceptions at different levels.
+
+https://raw.githubusercontent.com/Andreu997/Puzzle-Bobble/master/Screenshots/Gameplay/pop%20%26%20score.bmp
 
 There are also bonus points awarded for clearing the level in a specific amount of time. The starting bonus is 50.000 points that after 5 sec will start decaying until the 65 second mark is reached from where no bonus points will be awarded to the player.
