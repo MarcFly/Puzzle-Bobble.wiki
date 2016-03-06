@@ -1,7 +1,7 @@
 #### Narrative structure
 Puzzle Bobble: Bust-A-Move is a spin-off puzzle game of the Bubble Bobble saga, in which with the help of the dinosaurs Bub and Bob we must shoot bubbles into pairs of three in order to advancing into the levels. The bubbles have the enemies of the arcade game Bubble Bobble trapped inside, and when the player pops any, they fly out.
   
-There are 8 different enemies;
+There are 8 different enemies:
 
 -Super Socket / Invader is the one trapped in the red bubble.  
 -Hullaballoon(a.k.a. Boaboa) / Pulpul is in the yellow bubble.  
