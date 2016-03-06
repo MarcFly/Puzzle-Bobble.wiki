@@ -14,6 +14,6 @@ In THis first level the need to make groups of bubble in order to pass onto the 
 For this second level, the balls are put in a line right towerds the limit which makes it impossible for the player to shoot straight into it as it would make us lose almost immediately. Making the ball you shoot bounce of the walls is the one that is the only way to solve this level and having us introduced the second mechanic of the game.
 
 **Level 3**
-https://raw.githubusercontent.com/Andreu997/Puzzle-Bobble/master/Screenshots/Levels/Level%203.bmp
+![](https://raw.githubusercontent.com/Andreu997/Puzzle-Bobble/master/Screenshots/Levels/Level%203.bmp)
 #### Gameplay
 ()
