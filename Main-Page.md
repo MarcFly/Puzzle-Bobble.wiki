@@ -25,7 +25,7 @@ Puzzle Booble is an arcade puzzle video game in 2D for one or two players which 
    \- **Gameplay**
 
 ### [3- User Interface](https://github.com/Andreu997/Puzzle-Bobble/wiki/User-Interface)
-   \- **Levels**
+   \- **In Game**
 
    \- **Title Screen**
 
@@ -36,6 +36,8 @@ Puzzle Booble is an arcade puzzle video game in 2D for one or two players which 
    \- **Top Scores**
 
    \- **Final Screen**
+
+   \- **Multiplayer**
 
 ### [4- Audio](https://github.com/Andreu997/Puzzle-Bobble/wiki/Audio)
    \- **Music**
