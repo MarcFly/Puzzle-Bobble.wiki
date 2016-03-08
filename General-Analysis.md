@@ -55,7 +55,7 @@ To keep with the success of the PSP version, **Ultra Puzzle Bobble Pocket** was 
   
 To keep on the Nintendo market, on **2008**, a rather successfull versions were released by the name **Space Puzzle Bobble** (or Bust-A-Move Galaxy) (NDS), **Puzzle Bobble Plus!** (WiiWare) and, with the release of 3DS, **Puzzle Bobble 3D** (Bust-A-Move Universe) for the device (2011). Also a Xbox version came named **Puzzle Bobble Live** (2009).  
   
-After that, Taito opted to make several games for the mobile device market such as **Puzzle Bobble** (2009), **New Puzzle Bobble** (iOS)(2011) and **Bubblun March* (iOS and Android)(2014).
+After that, Taito opted to make several games for the mobile device market such as **Puzzle Bobble** (2009), **New Puzzle Bobble** (iOS)(2011) and **Bubblun March** (iOS and Android)(2014).
          
   
  
