@@ -37,7 +37,7 @@ Puzzle Bobble is a franchise with many titles and a long history.
   
 As said previously, this game started as a project by **Taito** and designed by **Seiichi Nakakuki** to make another type of games with the same characters and style of Bubble Bobble. It was released in Japan **June 1994** to be played on an arcade machine with a Taito B System board. Later, it was released in the **rest of the world on December 1994** for the NeoGeo arcade machine.   
   
-On **June 1995**, The sequel was released with the name **Puzzle Bobble 2** for Japan and **Bust-A-Move 2** or **Bust-A-Move again** for Europe and the United States. It was meant to be played on arcade machines but later the same year, after its seuccess,  it was also released for PlayStation, Sega Saturn, N64 and PC.  
+On **June 1995**, The sequel was released with the name **Puzzle Bobble 2** for Japan and **Bust-A-Move 2** or **Bust-A-Move again** for Europe and the United States. It was meant to be played on arcade machines but later the same year, after its success,  it was also released for PlayStation, Sega Saturn, N64 and PC.  
 This game added branching on the campaing so different endings could be achieved depending on players decisions when choosing a branched level. Also a tournament mode was included where the player could play the 2 player mode against the CPU.  
   
 Later, Puzzle Bobble 2 was re-launched with a new pack of levels and some modifications under the name **Puzzle Bobble 2X**.
